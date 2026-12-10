@@ -1,0 +1,68 @@
+name: Bug report
+description: Something behaves wrong with a specific game or setup
+title: "[Bug] "
+labels: ["bug", "needs-diagnostics"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Attach a diagnostics bundle — it answers most of the questions below in one file:
+        `BorderlessGaming.exe --diagnostics --out diag.txt`
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: 9.6.2 (tray menu → About)
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Game / title
+      placeholder: Game name + exe (e.g. cs2.exe)
+    validations:
+      required: true
+  - type: dropdown
+    id: api
+    attributes:
+      label: Renderer
+      options: [DX11, DX12, Vulkan, OpenGL, Unity, Unreal, Other/unknown]
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU + driver
+      placeholder: RTX 4070 / 566.36
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows build
+      placeholder: winver output
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Profile with target 1440p borderless
+        2. Launch game
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+    validations:
+      required: true
+  - type: textarea
+    id: diag
+    attributes:
+      label: Diagnostics output
+      render: text
+    validations:
+      required: false
