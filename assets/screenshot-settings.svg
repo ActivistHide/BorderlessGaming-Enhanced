@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="960" height="580" rx="12" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="959" height="579" rx="12" fill="none" stroke="#232c3d"/>
+  <rect width="960" height="42" rx="12" fill="#131a26"/>
+  <rect y="30" width="960" height="12" fill="#131a26"/>
+  <circle cx="22" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="66" cy="21" r="6" fill="#28c840"/>
+  <text x="96" y="27" fill="#8b98ad" font-size="13">Settings — Engine &amp; compatibility</text>
+  <rect x="24" y="66" width="912" height="490" rx="10" fill="#101724"/>
+  <text x="48" y="102" fill="#e8eefc" font-size="19" font-weight="700">Engine</text>
+  <text x="48" y="124" fill="#6f7f9c" font-size="12">Tuning that used to need a config file is now a checkbox. Defaults are tuned for safety.</text>
+  <g font-size="12" fill="#c9d6ef">
+    <rect x="48" y="146" width="580" height="50" rx="9" fill="#0e1626" stroke="#1d2941"/>
+    <text x="66" y="167">Hook method</text>
+    <text x="66" y="185" fill="#67769a" font-size="11">WinEvent + DWM, falls back to BitBlt for protected titles</text>
+    <rect x="492" y="157" width="118" height="28" rx="7" fill="#16203a" stroke="#2a3a5c"/>
+    <text x="506" y="176" fill="#cbd8f0">Automatic</text>
+    <rect x="48" y="206" width="580" height="50" rx="9" fill="#0e1626" stroke="#1d2941"/>
+    <text x="66" y="227">Apply delay after launch</text>
+    <text x="66" y="245" fill="#67769a" font-size="11">Waits for the game’s first swapchain before resizing</text>
+    <rect x="492" y="217" width="118" height="28" rx="7" fill="#16203a" stroke="#2a3a5c"/>
+    <text x="508" y="236" fill="#cbd8f0">1 800 ms</text>
+    <rect x="48" y="266" width="580" height="50" rx="9" fill="#0e1626" stroke="#1d2941"/>
+    <text x="66" y="287">Restore window on exit</text>
+    <text x="66" y="305" fill="#67769a" font-size="11">Puts the desktop back exactly as it was</text>
+    <rect x="548" y="277" width="62" height="28" rx="14" fill="#1d4ed8"/>
+    <circle cx="597" cy="291" r="9" fill="#dbeafe"/>
+  </g>
+  <text x="656" y="168" fill="#8b98ad" font-size="11" font-weight="700" letter-spacing="1.3">COMPATIBILITY</text>
+  <g font-size="12" fill="#c9d6ef">
+    <rect x="656" y="180" width="252" height="42" rx="8" fill="#141d2e" stroke="#243350"/>
+    <rect x="866" y="190" width="30" height="18" rx="9" fill="#1d4ed8"/>
+    <circle cx="887" cy="199" r="6" fill="#dbeafe"/>
+    <text x="672" y="205" font-size="11.5">Anti-cheat safe mode</text>
+    <rect x="656" y="230" width="252" height="42" rx="8" fill="#141d2e" stroke="#243350"/>
+    <rect x="866" y="240" width="30" height="18" rx="9" fill="#1d4ed8"/>
+    <circle cx="887" cy="249" r="6" fill="#dbeafe"/>
+    <text x="672" y="255" font-size="11.5">EAC / BattlEye allowlist</text>
+    <rect x="656" y="280" width="252" height="42" rx="8" fill="#141d2e" stroke="#243350"/>
+    <rect x="866" y="290" width="30" height="18" rx="9" fill="#2a3a5c"/>
+    <circle cx="874" cy="299" r="6" fill="#8fa3c4"/>
+    <text x="672" y="305" font-size="11.5">Debug overlay</text>
+  </g>
+  <rect x="48" y="336" width="860" height="150" rx="9" fill="#0b1220" stroke="#212c44"/>
+  <text x="66" y="360" fill="#8b98ad" font-size="11" font-weight="700" letter-spacing="1.3">ENGINE LOG</text>
+  <g font-family="Consolas, monospace" font-size="11" fill="#7f8fab">
+    <text x="66" y="386">[12:41:07] hook: attached to cs2.exe (pid 18420)</text>
+    <text x="66" y="406">[12:41:07] rule: profile "Competitive / 1440p" matched</text>
+    <text x="66" y="426">[12:41:08] dpi: scaled 100% → 1440p native</text>
+    <text x="66" y="446">[12:41:08] dwm: borders stripped, shadow off</text>
+    <text x="66" y="466" fill="#36d399">[12:41:08] ok: 0 dropped frames during transition</text>
+  </g>
+  <rect x="48" y="500" width="152" height="36" rx="8" fill="#16203a" stroke="#2a3a5c"/>
+  <text x="72" y="523" fill="#a9b8d4" font-size="12.5">Copy log</text>
+  <rect x="780" y="500" width="128" height="36" rx="8" fill="#4f8cff"/>
+  <text x="806" y="523" fill="#fff" font-size="12.5" font-weight="700">Apply</text>
+</svg>
