@@ -1,0 +1,30 @@
+name: Feature request
+description: Suggest a behaviour, profile option or supported title
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is painful today?
+      description: Describe the workflow, not the implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should happen instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Rule engine, Profiles, HDR/DPI, Multi-monitor, Hotkeys, CLI, UI, Installer/update, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you tried
+      description: Including "does nothing / works on vanilla 9.5.9" is useful.
