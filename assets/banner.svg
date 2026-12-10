@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#121a33"/>
+      <stop offset="1" stop-color="#0a0f1c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f8cff"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.3" r="0.6">
+      <stop offset="0" stop-color="#4f8cff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#4f8cff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#glow)"/>
+  <g stroke="#1d2743" stroke-width="1" opacity="0.55">
+    <path d="M0 80H1280M0 160H1280M0 240H1280"/>
+    <path d="M160 0V320M400 0V320M640 0V320M880 0V320M1120 0V320"/>
+  </g>
+  <g transform="translate(80 96)">
+    <rect x="0" y="0" width="72" height="72" rx="18" fill="url(#accent)"/>
+    <rect x="16" y="22" width="40" height="28" rx="6" fill="none" stroke="#fff" stroke-width="3"/>
+    <path d="M16 36h40" stroke="#fff" stroke-width="2" opacity="0.7"/>
+    <path d="M28 58v-4M44 58v-4" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="176" y="140" fill="#eef3ff" font-size="56" font-weight="800" letter-spacing="-1">Borderless Gaming</text>
+  <text x="178" y="186" fill="#7ea2ff" font-size="30" font-weight="700">ENHANCED EDITION</text>
+  <text x="178" y="228" fill="#9aa8c7" font-size="21">True fullscreen performance, zero alt-tab. 100+ titles, HDR and multi-monitor aware.</text>
+  <g transform="translate(980 110)">
+    <rect width="220" height="44" rx="22" fill="#0f1830" stroke="#26355c"/>
+    <circle cx="26" cy="22" r="7" fill="#36d399"/>
+    <text x="46" y="29" fill="#c9d6f5" font-size="16" font-weight="600">v9.6.2 · Windows x64</text>
+  </g>
+</svg>
