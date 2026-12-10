@@ -1,0 +1,22 @@
+# Build output
+bin/
+obj/
+artifacts/
+*.user
+*.suo
+.vs/
+
+# Installer output
+build/Output/
+build/*.exe
+
+# Local runtime data
+profiles/local/
+logs/
+diag.txt
+*.bgr.bak
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
