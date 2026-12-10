@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question / general help
+    url: https://github.com/OWNER/BorderlessGaming-Enhanced/discussions
+    about: Ask in Discussions — bugs with a game belong in an issue.
+  - name: Upstream bug (reproduces on 9.5.9)
+    url: https://github.com/Codeusa/Borderless-Gaming/issues
+    about: If the same thing breaks on vanilla Borderless Gaming, upstream owns it.
