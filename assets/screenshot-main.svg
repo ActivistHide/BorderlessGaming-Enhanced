@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="960" height="580" rx="12" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="959" height="579" rx="12" fill="none" stroke="#232c3d"/>
+  <rect width="960" height="42" rx="12" fill="#131a26"/>
+  <rect y="30" width="960" height="12" fill="#131a26"/>
+  <circle cx="22" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="66" cy="21" r="6" fill="#28c840"/>
+  <text x="96" y="27" fill="#8b98ad" font-size="13">Borderless Gaming — Enhanced</text>
+  <text x="884" y="27" fill="#4f8cff" font-size="13" font-weight="600">PRO</text>
+  <rect x="24" y="66" width="200" height="490" rx="10" fill="#101724"/>
+  <text x="42" y="98" fill="#5c6a85" font-size="11" font-weight="700" letter-spacing="1.4">WORKSPACE</text>
+  <g font-size="13">
+    <rect x="34" y="110" width="180" height="34" rx="8" fill="#1b2740"/>
+    <rect x="42" y="121" width="4" height="12" rx="2" fill="#4f8cff"/>
+    <text x="56" y="132" fill="#dde7fb" font-weight="600">Game library</text>
+    <text x="56" y="172" fill="#93a1ba">Profiles</text>
+    <text x="56" y="206" fill="#93a1ba">Hotkeys</text>
+    <text x="56" y="240" fill="#93a1ba">Monitor rules</text>
+    <text x="56" y="274" fill="#93a1ba">HDR &amp; scaling</text>
+  </g>
+  <text x="42" y="322" fill="#5c6a85" font-size="11" font-weight="700" letter-spacing="1.4">TOOLS</text>
+  <g font-size="13" fill="#93a1ba">
+    <text x="56" y="352">Capture helper</text>
+    <text x="56" y="386">Diagnostics</text>
+    <text x="56" y="420">Import / export</text>
+  </g>
+  <rect x="34" y="470" width="180" height="66" rx="10" fill="#141d2e" stroke="#243350"/>
+  <text x="48" y="494" fill="#c8d6ef" font-size="12" font-weight="600">Engine: attached</text>
+  <text x="48" y="514" fill="#6f7f9c" font-size="11">1.4 ms frame hook</text>
+  <text x="48" y="528" fill="#36d399" font-size="11">● Listening for games</text>
+  <rect x="244" y="66" width="692" height="490" rx="10" fill="#101724"/>
+  <text x="266" y="100" fill="#e8eefc" font-size="19" font-weight="700">Game library</text>
+  <text x="266" y="122" fill="#6f7f9c" font-size="12">Rules apply automatically the moment a process starts — no manual list work.</text>
+  <rect x="266" y="138" width="420" height="34" rx="8" fill="#0b1220" stroke="#212c44"/>
+  <text x="282" y="160" fill="#526280" font-size="12">Search title, exe or profile…</text>
+  <rect x="700" y="138" width="110" height="34" rx="8" fill="#4f8cff"/>
+  <text x="724" y="160" fill="#fff" font-size="12" font-weight="700">Add game</text>
+  <rect x="820" y="138" width="92" height="34" rx="8" fill="#16203a" stroke="#26355c"/>
+  <text x="836" y="160" fill="#9fb2d6" font-size="12">Auto-detect</text>
+  <g font-size="12">
+    <rect x="266" y="188" width="646" height="56" rx="9" fill="#0e1626" stroke="#1d2941"/>
+    <rect x="280" y="200" width="32" height="32" rx="8" fill="#1d2a45"/>
+    <text x="292" y="222" fill="#7ea2ff" font-size="13" font-weight="700">CS</text>
+    <text x="326" y="211" fill="#dfe8fa" font-size="13" font-weight="600">Counter-Strike 2</text>
+    <text x="326" y="230" fill="#67769a" font-size="11">cs2.exe · 2560×1440 · 240 Hz · Monitor 1</text>
+    <rect x="742" y="203" width="52" height="26" rx="13" fill="#14351f"/>
+    <circle cx="782" cy="216" r="9" fill="#36d399"/>
+    <text x="806" y="222" fill="#6f8aa8" font-size="11">HDR</text>
+    <rect x="266" y="252" width="646" height="56" rx="9" fill="#0e1626" stroke="#1d2941"/>
+    <rect x="280" y="264" width="32" height="32" rx="8" fill="#2a2045"/>
+    <text x="290" y="286" fill="#c4a4ff" font-size="13" font-weight="700">AL</text>
+    <text x="326" y="275" fill="#dfe8fa" font-size="13" font-weight="600">Apex Legends</text>
+    <text x="326" y="294" fill="#67769a" font-size="11">r5apex.exe · 1920×1080 · 165 Hz · Monitor 2</text>
+    <rect x="742" y="267" width="52" height="26" rx="13" fill="#14351f"/>
+    <circle cx="782" cy="280" r="9" fill="#36d399"/>
+    <rect x="266" y="316" width="646" height="56" rx="9" fill="#0e1626" stroke="#1d2941"/>
+    <rect x="280" y="328" width="32" height="32" rx="8" fill="#1d3a35"/>
+    <text x="291" y="350" fill="#5eead4" font-size="13" font-weight="700">GTA</text>
+    <text x="326" y="339" fill="#dfe8fa" font-size="13" font-weight="600">GTA V — Enhanced</text>
+    <text x="326" y="358" fill="#67769a" font-size="11">GTA5_Enhanced.exe · windowed 1720×1080 · Frame cap 144</text>
+    <rect x="742" y="331" width="52" height="26" rx="13" fill="#14351f"/>
+    <circle cx="782" cy="344" r="9" fill="#36d399"/>
+    <rect x="266" y="380" width="646" height="56" rx="9" fill="#0e1626" stroke="#1d2941" stroke-dasharray="4 3"/>
+    <text x="282" y="414" fill="#5c6a85" font-size="12">+ Drop an .exe here to create a rule in 3 seconds</text>
+  </g>
+  <rect x="266" y="452" width="320" height="88" rx="9" fill="#0b1220" stroke="#212c44"/>
+  <text x="284" y="476" fill="#8b98ad" font-size="11" font-weight="700" letter-spacing="1">LIVE PREVIEW</text>
+  <text x="284" y="498" fill="#5b6b88" font-size="11">Target: windowed 2560×1440 · borderless</text>
+  <rect x="284" y="508" width="284" height="18" rx="4" fill="#16203a"/>
+  <rect x="284" y="508" width="196" height="18" rx="4" fill="#4f8cff" opacity="0.5"/>
+  <rect x="606" y="452" width="306" height="88" rx="9" fill="#0b1220" stroke="#212c44"/>
+  <text x="624" y="476" fill="#8b98ad" font-size="11" font-weight="700" letter-spacing="1">ACTIVE TOGGLE</text>
+  <text x="624" y="504" fill="#e8eefc" font-size="16" font-weight="700">Ctrl + Alt + B</text>
+  <text x="624" y="524" fill="#5b6b88" font-size="11">per-game hotkey, no global conflicts</text>
+</svg>
