@@ -1,0 +1,47 @@
+name: Game compatibility report
+description: Confirm a title works, or report one that does not
+title: "[Compat] <game name> <result>"
+labels: ["compatibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Verified titles go into the README list. Be precise — a "works" report is worth as much as a bug.
+  - type: input
+    id: title
+    attributes:
+      label: Title + exe
+      placeholder: Elden Ring / eldenring.exe
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options: ["Works (add to verified list)", "Works with a profile tweak", "Broken", "Anti-cheat blocks it"]
+    validations:
+      required: true
+  - type: dropdown
+    id: api
+    attributes:
+      label: Renderer
+      options: [DX11, DX12, Vulkan, Unity, Unreal, Other]
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU + driver
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows build
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes / tweaks that were needed
+      description: Apply delay, `--legacy-blt`, DPI setting, safe mode…
